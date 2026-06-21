@@ -1,11 +1,31 @@
-tmp/
-components/
-managed_components/
+# Build outputs
 build/
-.vscode/
-.devcontainer/
-sdkconfig.old
 sdkconfig
+sdkconfig.old
+
+# Managed components (pulled by ESP-IDF)
+managed_components/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dev containers
+.devcontainer/
+
+# Dependencies lock
 dependencies.lock
+
+# Environment
 .env
+
+# Environment files
+tmp/
 releases/
+
+# OS
+.DS_Store
+Thumbs.db
